@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><title>厨房 · 三维预览</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><title>大华·星曜 | 三维预览</title>
 <style>body{background:#f3f3ef;color:#194843;font:16px system-ui;margin:10vh 8vw}h1{font-size:24px}p{line-height:1.8}</style>
 <h1>厨房 · 三维预览</h1><p id="status">请使用包含 # 及后续字符的完整分享链接打开。</p>
 <script>
@@ -7,7 +7,7 @@
  if(!/^[a-f0-9]{64}$/.test(key))return
  try{
  msg.textContent='正在加载厨房模型…'
- const res=await fetch('./app.bin?v=c9009bc6ddf17c')
+ const res=await fetch('./app.bin?v=c21c37d917d68e')
  if(!res.ok)throw Error()
  const data=new Uint8Array(await res.arrayBuffer())
  const k=await crypto.subtle.importKey('raw',Uint8Array.from(key.match(/../g),x=>parseInt(x,16)),'AES-GCM',false,['decrypt'])
