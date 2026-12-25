@@ -7,7 +7,7 @@
  if(!/^[a-f0-9]{64}$/.test(key))return
  try{
  msg.textContent='正在加载厨房模型…'
- const res=await fetch('./app.bin?v=a831ab707b5333')
+ const res=await fetch('./app.bin?v=795716120cb913')
  if(!res.ok)throw Error()
  const data=new Uint8Array(await res.arrayBuffer())
  const k=await crypto.subtle.importKey('raw',Uint8Array.from(key.match(/../g),x=>parseInt(x,16)),'AES-GCM',false,['decrypt'])
